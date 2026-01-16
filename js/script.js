@@ -1,0 +1,5 @@
+WelcomeMessage():
+
+function WelcomeMessage() {
+    prompt
+}
